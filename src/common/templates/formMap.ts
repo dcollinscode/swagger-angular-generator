@@ -7,7 +7,7 @@ export class FormMap extends FormGroup {
     super(controls, ...rest);
   }
 
-  setValue(value: Record<string, any>, options: {onlySelf?: boolean, emitEvent?: boolean} = {}): void {
+  override setValue(value: Record<string, any>, options: {onlySelf?: boolean, emitEvent?: boolean} = {}): void {
     this.setShape(Object.keys(value));
     super.setValue(value, options);
   }
