@@ -7,7 +7,7 @@ export class FormArrayExtended extends FormArray {
     super(controls, ...rest);
   }
 
-  setValue(value: any[], options: {onlySelf?: boolean, emitEvent?: boolean} = {}): void {
+  override setValue(value: any[], options: {onlySelf?: boolean, emitEvent?: boolean} = {}): void {
     this.setSize(value.length);
     super.setValue(value, options);
   }
